@@ -109,6 +109,8 @@ Let's say there is a charged particle moving along the compactified dimension. A
 
 A problem can be seen if we consider gravity. If we describe it the same way as we describe electric field, even small air flow through it will amplify itself and create strong wind. That means that we need something to counteract this effect.
 
+The potential in this case still can exist, but we would need to add a rule that crossing a cut surface adds a constant that may be different for different cut surfaces. However, it may be possible to devise a solution where we don't, but the flow through a closed surface can't change other than by charges passing through it. Here, the portal becomes like a tiny dipole.
+
 # A closed time-like curve achieved with portals
 Turns out portals are enough to travel back in time and even create paradoxes.
 
