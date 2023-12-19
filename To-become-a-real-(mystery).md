@@ -15,7 +15,7 @@ If these are copyrighted, that means that claiming them allows Orisphera to find
 ## Part 1
 Orisphera remembered these lines many times and searched for them on the internet by the first half, but doesn't remember what they found.
 
-AThere was a time when they remember that they couldn't find it by the first half, but don't remember what they found by entire verse.
+There was a time when they remember that they couldn't find it by the first half, but don't remember what they found by entire verse.
 
 Later, they tried the entire verse again and couldn't find it even by putting "песня или стихотворение" in the query.
 
