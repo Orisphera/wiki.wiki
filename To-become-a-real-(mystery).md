@@ -12,6 +12,7 @@ If these are copyrighted, that means that claiming them allows Orisphera to find
 И уметь немало
 
 # History
+## Part 1
 Orisphera remembered these lines many times and searched for them on the internet by the first half, but doesn't remember what they found.
 
 AThere was a time when they remember that they couldn't find it by the first half, but don't remember what they found by entire verse.
@@ -19,6 +20,25 @@ AThere was a time when they remember that they couldn't find it by the first hal
 Later, they tried the entire verse again and couldn't find it even by putting "песня или стихотворение" in the query.
 
 Later, they realised that it seems like they don't remember it when they use Google. (They use two search engines: Brave and Google.) They have searched it several times after the above two cases; when they searched it using Brave again, they found this article as one of the results and confirmed the hypothesis.
+
+## Part 2
+It seems like two similar cases have been found, with some not very long time between them. Several coincidences happened at that time, too.
+
+First, Orisphera remembered something from a song. They can't express what they remember. It is yet to be found. However, it was a bit similar to the *Большой секрет* (Big Secret) chorus. After that, Orisphera remembered the Russian word *фурычить*, which was a slang for 'to work'. Then, they remembered a song that starts with "1 2 3 4 5, вышел зайчик погулять" (1 2 3 4 5, a bunny went for a walk). Unlike similar English songs, it didn't have "6 7 8 9 10" afterwards. However, they remembered a part incorrectly. The incorrect part didn't rhyme. So, they decided to search for it.
+
+When searching, they saw a weird suggestion: "1 2 3 4 5 вышел винтик погулять" (1 2 3 4 5, a little bolt went for a walk). Curious, they tried it afterwards. It turned out to be the lyrics of a song. The song used the word *фурычить*. Its verses were also a bit similar to what Orisphera remembered in the beginning of this this part
+
+So, Orisphera searched for **песня про винтик**. They don't remember what they found. They don't remember what they found when searching on YouTube, either.
+
+So, they searched for it on Yandex.Music. They found the song. It came with a short animation. In that animation, a character Orisphera knew as Nolik ran in what looked like a large room or resembling one (though maybe he himself was small, like Rabbert). The running was slower than the camera movement. Then, he jumped and the camera slowed down. At the peak of his jump, he briefly went out of sight and disappeared. The camera revealed two bolts lying there, and a third one appeared where Nolik disappeared and landed next to them.
+
+After that song, YM suggested *Big Secret*. Later in the stream, there was *Девочки в плащах* (Girls in Coats), which Orisphera found similar to the chorus of another song. That other song followed immediately.
+
+Orisphera doesn't know for sure where Nolik is from. They just didn't look for that. They used to think he was a character from a program on a radio station called Detskoye Radio (Children Radio). However, searching for "нолик детское радио" put that in doubt. So, now Orisphera thinks DR just accidentally gave two characters the same names as characters from where Nolik was from. Most likely, Nolik and others are some sort of Yandex mascots. (Interestingly, even by including Yandex in the search prompt, Orisphera couldn't find other characters without including Nolik there.) The evidence for that was a character that looks similar to Nolik and others in a notification from Yandex.Music. Their proportions were a bit different, but colors and the emblem on the chest suggested a connection. Orisphera also had a memory of Nolik and one other character appearing in another context also from Yandex.
+
+To find that, Orisphera tried searching for "песня про дронов". They found a song. Weirdly, they only remember some parts of it from listening. However, it was called *Песня Нолика про дрон (Nolik's song about a drone) and the animation for it featured Nolik dancing. After that, there was *Rom Bim Bom* by *Rombi & Bombi*. It isn't very much related to the rest of the story. However, it's semantically close to an episode from an animated series they had coincidentally watched at that time. (It's *BFDI:TPOT 9: Outbreak at Stake.*)
+
+Soon, they found a post on Reddit asking why something existed. An image of Nolik and another character was there. (The other character was also one of the three Orisphera considers main.) They read the first comment, and it didn't make sense. It was "Нолик, почини меня." Orisphera searched for **нолик почини меня**. Once again, they don't remember what they found.
 
 # Theories
 Orisphera doesn't have any clue on why they forgot what they found most of the time.
