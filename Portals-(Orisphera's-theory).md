@@ -2,9 +2,11 @@ _Orisphera is not a physicist, so everything in this article is just speculation
 
 **Portals** are hypothetical physical objects studied by [[Orisphera]]. The name was picked randomly. It may have been influenced by the computer game series _Portal_ if WYG is not the only thing from there that Orisphera used to know but forgot, but the evidence for that is very weak.
 
-Orisphera's idea was to imagine space that can only curve in the form of portals and physics in it. Later they found out that the 2D version of that is already known as Riemann surfaces.
+Orisphera's idea was to imagine space that can only curve in the form of portals and physics in it.
 
-Portals have been implemented in the computer game [[Ortal (video game)|Ortal]]. An interesting result is that in 2-dimensional space, the number of portals is always even provided that the outside geometry is perfectly normal.
+There is an implementation of portals, two WIP implementations, and some planned implementations. The already made and WIP implementations only have 2 dimensions of space.
+
+An interesting result is that in 2-dimensional space, the number of portals is always even provided that the outside geometry is perfectly normal.
 
 # Definitions
 Portals are conic singularities with the $720^\circ$ angle. What that means will be explained below. By combining portals, you can make something that acts like a singularity with other angles. Orisphera has read an article stating that conic singularities are not as interesting as black hole singularities but thinks that the former are interesting, too.
@@ -99,7 +101,7 @@ The criteria that an electrostatic field must satisfy are that its curl is null 
 
 When trying to find it algebraically, Orisphera came up with the concept of **quasi-charge** of cut surfaces. It is the charge that makes the same field in space without cut surfaces.
 
-Originally, Orisphera thought it would be the same as the flow of the field through the cut surface, but then they discovered a setup where it's not. Orisphera called the quasi-charge in this case the induced quasi-charge. To make it, instead of putting it into external field, Orisphera put a charged particle between the locations. In this case, they get positive quasi-charge on the one side and negative quasi-charge on the other one. The same happens with quasi-mass, so the locations should repel if they work this way and there is no strong same-shape requirement. (Here, Orisphera assumes that quasi-charge and quasi-mass work like charge and mass of a normal particle do.)
+Originally, Orisphera thought it would be the same as the flow of the field through the cut surface. Later, they discovered a setup where it's not. Orisphera called the quasi-charge in this case the induced quasi-charge. To make it, instead of putting it into external field, Orisphera put a charged particle between the locations. In this case, they get positive quasi-charge on the one side and negative quasi-charge on the other one. The same happens with quasi-mass, so the locations should repel if they work this way and there is no strong same-shape requirement. (Here, Orisphera assumes that quasi-charge and quasi-mass work like charge and mass of a normal particle do.)
 
 Orisphera didn't define the rules for what happens in the portal itself. At first, that might not seem like a big deal, but it is, because even a dot changes what is around it if it's charged. As another example, if a magnet falls through the disk of an imaginary circle, it just falls, but if that circle is made out of a superconductor, it can't just fall through.
 
@@ -114,13 +116,13 @@ The potential in this case still can exist, but we would need to add a rule that
 # A closed time-like curve achieved with portals
 Turns out portals are enough to travel back in time and even create paradoxes.
 
-Note that not every time-travelling can create paradoxes. Moreover, not every time-travelling to the past can create paradoxes. For example, if we define time as the local time, travelling to the west fast enough will send you back in time, but you cannot go back because you can't go east fast enough. (In the case of Earth, you can travel further to the east and jump one day into the future as you cross the [International Date Line](en.wikipedia.org/wiki/International Date Line), which is like compactification, and the space is curved, but that's not important - the same argument can be said about a flat space that isn't "compactified".) In order to make a paradox, you need something called a closed time-like curve. It's a path that, when you take it, takes you to the point in spacetime where you started.
+Note that not every time-travelling can create paradoxes. Moreover, not every time-travelling to the past can create paradoxes. For example, if we define time as the local time, travelling to the west fast enough will send you back in time, but you cannot go back because you can't go east fast enough. (In the case of Earth, you can travel further to the east and jump one day into the future as you cross the [International Date Line](en.wikipedia.org/wiki/International Date Line). Also, the space is curved. However, that's not important. The same argument can be said about a flat space that isn't "compactified".) In order to make a paradox, you need something called a closed time-like curve. It's a path that, when you take it, takes you to the point in spacetime where you started.
 
 To see how that's possible, we need to use the special relativity theory. It basically states that the spacetime geometry is not what we think it is, and in order to express something in a different reference frame, you have to use a transform different from the one we use normally. The difference only gets apparent at high speeds.
 
-When something goes through a cut surface, it gets to its other location simultaneously with its "disappearance" in the original location. However, simultaneity is relative, and if the cut surface was created in a moving spaceship, it makes time travel possible. With another cut surface, you can make a closed time-like loop.
+When something goes through a cut surface, it gets to its other location simultaneously with its "disappearance" in the original location. However, simultaneity is relative. If the cut surface was created in a moving spaceship, it makes time travel possible. With another cut surface, you can make a closed time-like loop.
 
-This might seem like an argument against the existence of portals, but scientists consider closed time-like loops a real possibility. While the (incorrect) multiverse interpretation of quantum mechanics suggests that a time-traveller may end up in a different universe<ref>i.e., the universes whose amplitudes majorly affected the amplitudes of a group of similar universes through time-travelling can be different</ref>, the solutions that scientists consider is weirder: in one of them, the universe would fix itself (Orisphera knows ways that could happen in two cases (one way for each); in both cases, the time-traveller happens to be misinformed) or the time-traveller wouldn't even think of creating one. The multiverse solution also implies (or at least seems to imply) that by going through a cut surface you end up in a different universe<ref>in the same sense</ref>. This results (or at least seems to result) in a problem when trying to recombine portals.
+This might seem like an argument against the existence of portals, but scientists consider closed time-like loops a real possibility. The (incorrect) multiverse interpretation of quantum mechanics suggests that a time-traveller may end up in a different universe<ref>i.e., the universes whose amplitudes majorly affected the amplitudes of a group of similar universes through time-travelling can be different</ref>. The solutions that scientists consider are weirder. In one of them, the universe would fix itself. (Orisphera knows ways that could happen in two cases (one way for each). In both cases, the time-traveller happens to be misinformed). In another one, the time-traveller wouldn't even think of creating one. The multiverse solution also implies (or at least seems to imply) that, by going through a cut surface, one ends up in a different universe<ref>in the same sense</ref>. This results (or at least seems to result) in a problem when trying to recombine portals.
 
 These results don't apply to compactificationless versions.
 
@@ -128,9 +130,9 @@ These results don't apply to compactificationless versions.
 Note that these generalisations are **not** what Orisphera calls generalised cut surfaces. Also, they don't exist in compactificationless versions.
 
 ## Size-changing portals
-The locations of these have different sizes, and you can make something larger or smaller using them. Quantum mechanics probably wouldn't allow that or the dilaton filed, which can change the size of objects.
+The locations of these have different si~~z~~es, and one could make something larger or smaller using them. Quantum mechanics probably wouldn't allow that. However, there's the dilaton field, which Orisphera remembers reading changes the si~~z~~e of objects.
 
-Note that portals themselves aren't "size-changing" in a detectable sense, but closed paths through the cut surfaces are. The same note applies to other generalisations.
+**Note that portals themselves aren't "si~~z~~e-changing" in a detectable sense, but closed paths through the cut surfaces are. The same note applies to other generalisations.**
 
 ## Time-travelling portals
 The locations of these are shifted in time. They allow for easy closed time-like curves.
@@ -139,52 +141,67 @@ The locations of these are shifted in time. They allow for easy closed time-like
 These are a combination of the above.
 
 ## Time-dilating portals
-These are a version of time-travelling portals where the time you travel by depends on the time linearly and going through these changes the rate at which processes happen in a way that you don't notice anything.
+These are a version of time-travelling portals where the time you travel by depends on the time linearly. Going through these changes the rate at which processes happen in a way that one doesn't notice anything.
 
 ## Size-changing time-dilating portals
 These are a combination of the above.
 
 ## Speed-preserving size-changing time-dilating portals
-These are a version of the above where the amounts by which size and time are changed are the same.
+These are a version of the above where the factors by which si~~z~~e and time are changed are the same.
 
-Special relativity seems to disallow other size-changing and time-dilating portals.
+Special relativity seems to disallow other si~~z~~e-changing and time-dilating portals.
 
 ## Weak portals
-These are not a generalisation. They can be made from normal portals (except for normal size-changing ones that are not just a straight line) by gluing their locations together. In order to get to the original point, you have to go around them and go along them for a particular distance for shifted weak portals and time-travel to their previous or next (depending on the direction) period of oscillations for weak time-travelling portals, and if they are size-changing and/or time-dilating, you'll get your size changed and/or time dilated respectively.
+These are not a generalisation. They can be made from normal portals (except for normal size-changing ones that are not just a straight line) by gluing their locations together. In order to get to the original point, one has to go around them and:
+* go along them for a particular distance for shifted weak portals;
+* time-travel to their previous or next (depending on the direction) period of oscillations for weak time-travelling portals.
+
+If they are size-changing and/or time-dilating, they'll get your size changed and/or time dilated respectively.
 
 Although Orisphera called these weak portals, it's possible to create normal portals from shifted weak portals. One special case of them, which Orisphera calls the $180^\circ$-shift portals, is also a normal portal and can also be made by making a normal portal recombine with itself.
 
-It was mentioned before that there's nothing really "size-changing" or "time-travelling" (or "time-dilating") about portals themselves in any detectable sense, but with weak portals, that's not true.
+It was mentioned before that there's nothing really "size-changing" or "time-travelling" (or "time-dilating") about portals themselves in any detectable sense. With weak portals, that's not true.
 
 # Pushing one location through the other one
 If you push one location of a cut surface through the other one, several things can happen depending on how you do so.
 
 In 2D, this will create super-free portals.
 
-In 3D, it may seem like you can do that by using an ellipse-shaped portal and rotating them in a way that you normally rotate an ellipse-shaped ring to fit it through another one of the same shape and size. However, in this case it will bump into itself. (If you stick them on a plank, the plank will bump into the portal; if you put the location that you push through the other one in a box, the box will bump into its own inside.)
+In 3D, it may seem like you can do that by using an ellipse-shaped portal and rotating them in a way that you normally rotate an ellipse-shaped ring to fit it through another one of the same shape and size. However, in this case it will bump into itself. (If you stick them on a plank, the plank will bump into the portal. If you put the location that you push through the other one in a box, the box will bump into its own inside.)
 
-Interestingly, if you do it in a certain way, it will recombine with itself and make a $180^\circ$-shift portal that goes through its own cut surface; you can bring these "ends" together to make a normal one. Note that the recombination is a version of the flattening, so the case where the location we put it through doesn't move is already paradoxical (assuming we have the strong same-shape requirement, which, as stated above, makes more sense than the "weak" version).
+Interestingly, if you do it in a certain way, it will recombine with itself and make a $180^\circ$-shift portal that goes through its own cut surface. You can bring these "ends" together to make a normal one. Note that the recombination is a version of the flattening, so the case where the location we put it through doesn't move is already paradoxical (assuming we have the strong same-shape requirement, which, as stated above, makes more sense than the "weak" version).
 
-Another option is to use size-changing portals. In this case, you can think of the cut surface avoiding this and eventually forming a "bubble" with itself inside. If you remove it and swap the insides, you will have a separate world that is "compactified" in an unusual way.
+Another option is to use si~~z~~e-changing portals. In this case, you can think of the cut surface avoiding this and eventually forming a "bubble" with itself inside. If you remove it and swap the insides, you will have a separate world that is "compactified" in an unusual way.
 
 A similar thing for time-travelling portals creates a world where the time is compactified, i.e., everything there must oscillate with the same period.
 
 No version of this is possible in compactificationless versions.
 
 # Implementation in computer games
-Ortal is the only game that implements portals like these that Orisphera knows. If you want to make another computer game with them, you should note this:
+Orisphera knows the following implementations of portals (not counting the time dimension; see below for what 2DLL means):
+
+* Ortal (2D, 2DLL) in Python;
+* (WIP) Drag'n'Drop Portals (2D, 2DLL) in C++ (currently with an unknown bug resulting in memory corruption when loading);
+* (WIP) Paul's Weird Adventure (2D, 2DLL) in JS;
+* (Planned) BlenderP (3D, cut surfaces) (if enabled in space settings) (Blender fork);
+* (Planned) A voxel game engine (arbitrary number of dimensions, the method may depend);
+* (Planned) A variation of chess.
+
+One wanting to make a computer game with them should note this:
 
 ## Storage
-Ortal stores the map as a two-dimensional linked list. This can be thought of as putting a one-sided cut surface between every 2 adjacent cells. This option is viable if portals can only go along some grid lines in 3D or be in vertices in 2D or are "thick," i.e., occupying space that includes where they can go in the first case. Another option is to use cut surfaces like Orisphera uses. This allows for the following:
+Ortal stores the map as a two-dimensional linked list. This can be thought of as putting a one-sided cut surface between every 2 adjacent cells. This option is viable if portals can only go along some grid lines in 3D or be in vertices in 2D or are "thick," i.e., occupying space that includes where they can go in the first case
+
+Another option is to use cut surfaces like Orisphera uses in their mind. This allows for the following:
 
 * It can be used for optimisation.
-* It allows for cut surfaces that have one location rotated by an arbitrary angle relative to the other one; note that that's impossible in such games as Minetest.
+* It allows for cut surfaces that have one location rotated by an arbitrary angle relative to the other one; note that that's impossible in voxel games.
 * It can be used to create games without the strong same-shape requirement.
 
-It's probably already the way compactification is implemented in (2D) computer games.
+It's probably already the way compactification is implemented in (2D) computer games and other programs.
 
 ## Rendering
-It shouldn't be very hard to implement support for cut surfaces in ray tracing or similar techniques, but if you want to use Z-buffering as a faster method, that's not that easy. Here are the possible ways to do that:
+It shouldn't be very hard to implement support for cut surfaces in ray tracing or similar techniques, but if you want to use ~~Z~~-buffering as a faster method, that's not that easy. Here are the possible ways to do that:
 
 * You can use something like planar reflections or portal rendering. This option is similar to how they're rendered in Ortal. The idea is to use a virtual camera whenever a cut surface has to be rendered and place its footage there.
 * Orisphera doesn't understand Cube Maps or SSR, but they probably can also be used for this purpose.
@@ -193,49 +210,59 @@ It shouldn't be very hard to implement support for cut surfaces in ray tracing o
 ## Fields
 Many games have gravity. With portals, implementing it might not be very easy.
 
-In general case, you can solve the equations explicitly, but that would be way too slow. You can approximate the solution by dissecting the space into parts that you assume to have homogenous field inside. The larger the parts are, the faster but less accurate it should be.
-
-You can also use quasi-charge - in this case, quasi-mass. That should be faster.
+In general case, you can solve the equations explicitly, but that probably would be way too slow. You can approximate the solution by dissecting the space into parts that you assume to have homogenous field inside. The larger the parts are, the faster but less accurate it would be. You can also use quasi-charge - in this case, quasi-mass.
 
 In cases where the simple solution works, you can use it. In other cases, you can use simple solution to approximate what should happen. That approximation is not very good, but it's probably the fastest possible.
 
+One can also make each object have its own "down" direction. That wouldn't be physically accurate, but games don't have to be.
+
+For gravity, another option is to make it behave like acceleration. That matters with SSSR. (Note that, without smooth spacetime curvature, it's only possible on a flat Earth.) In this case, for example, there can't be one location sticked to a wall and another one lying on the floor.
+
 ## Vertical objects
-In many games, there are things that are always vertical. One example is the camera rotation: the direction that is up on the screen is always up, and you look up or down when you move your mouse way up or down, respectively. The player's hitbox is also an example of that. Orisphera thinks the best way to do that is to define the directions based on gravity. In null gravity, they can stay like they were before entering it.
+In many games, there are things that are always vertical. One example is the camera rotation: the direction that is up on the screen is always up, and you look up or down when you move your mouse way up or down, respectively. The player's hitbox is also an example of that. Orisphera thinks the best way to do that is to define the directions based on gravity. In no gravity, they can stay like they were before entering it.
 
 ## Moving objects on some distance
-In some games, you can move objects so that they are always in front of the player on some distance from them. If other objects can pass between them, that's a problem. You can make an exception for portals and make it disconnect, move closer to the player, or block the movement with an invisible rigid stick connecting the player with the "held" item when a portal passes there, but it would probably be more interesting if it moved like it should, but in a different place.
+In some games, you can move objects so that they are always in front of the player on some distance from them. If other objects can pass between them, that's a problem. You can make an exception for portals and make it one of the following when a portal passes there:
+
+* The object disconnects;
+* The object moves closer to the player:
+* The movement is blocked. (You can think of that as an invisible rigid stick connecting the player with the "held" item);
+* It would probably be more interesting if it moved like it should, but in a different place.
 
 ## Commands with coordinates
 With portals, it would make more sense to not use coordinates to describe places in commands (where to teleport to or summon something) but instead use the way you have to travel to get there.
 
 ## Velocity of objects passing through cut surfaces
-You should note that the velocity relative to the cut surface is preserved. So, if you have cut surfaces with differently rotated locations (note that, if you have the strong same-shape requirement, you can't create such cases without already having them), you should rotate the velocity of objects passing through it, and, if one location of a cut surface can move with a velocity different form the other one (same, except you can use the previous ones in a different frame of reference to create them), you should add or subtract the difference of the velocities of them. That shouldn't be hard to implement, but you may miss that, resulting in bugs.
+You should note that the velocity relative to the cut surface is preserved. So, if you have cut surfaces with differently rotated locations[^1], one should rotate the velocity of objects passing through it. One should also add or subtract the difference of the velocities of them, if it can be there[^2]. These points shouldn't be hard to implement, but you may miss that, resulting in bugs.
+
+[^1]: Note that, if it has the strong same-shape requirement, you can't create such cases without already having them.
+[^2]: One can imagine a game where one location of a cut surface can't move with a velocity different from the other one. All the implementations Orisphera currently thinks of, except for BlenderP, are like that. In them, there's no principle of relativity. With PoR, the existence of rotated cut surfaces implies the existence of that. In most of them, there can be rotated cut surfaces. Orisphera doesn't have any plans for a game where cut surface locations can be different velocities, but not rotation.
 
 # Metric
 With portals, it's harder to find the distance between two points.
 
-Of course, it is the length of the shortest path between two points, which is called a geodesic. However, if we define them as always going straight, they are not always the shortest path. A counterexample is on a sphere is the longer part of a big circle; Orisphera doesn't know for sure if they are called so. A similar example can be seen in the default starting position of a cut surface if you go the wrong direction along the compactified dimension.
+Of course, it is the length of the shortest path between two points, which is called a geodesic. However, if we define them as always going straight, they are not always the shortest path. A counterexample is that on a sphere is the longer part of a big circle. Orisphera doesn't know for sure if they are called so. A similar example can be seen in the default starting position of a cut surface if you go the wrong direction along the compactified dimension.
 
 In addition, there are cases where the shortest path goes through a portal. In these cases, if you let an imaginary point travel along it, it may be unable to decide where to go after it. Maybe you can solve this problem by allowing the angle at which you send it to be [[wikipedia:Surreal numbers|surreal]].
 
 (The above paragraph also applies to spaces with impenetrable walls.)
 
-There's a difference between non-optimal paths on a sphere and in otherwise null-curvature spaces with portals and/or compactified dimensions: the former have more optimal paths in any radius-$\varepsilon$ neighborhood, while the latter don't for small enough $\varepsilon$.
+There's a difference between non-optimal paths on a sphere and in otherwise null-curvature spaces with portals and/or compactified dimensions. The former have more optimal paths in any radius-$\varepsilon$ neighborhood. The latter don't for small enough $\varepsilon$.
 
 # Applications if they exist
 ## Remote moving & matter transfer
 With portals, you can make what appears from the outside to be two separate objects to be connected and able to transfer matter between them and probably move one part relative to the other in a controlled way, including not moving at all. You probably can also do the latter using fields, though the interaction with other portals would be different.
 
-To do so, you can just make a piece of space with all the dimensions compactified and two additional cut surfaces (with portals), one location of each of which is in that space, and the other ones are in the parts of the object you're making.
+To do so, one could just make a piece of space with all the dimensions compactified and two additional cut surfaces (with portals), one location of each of which is in that space, and the other ones are in the parts of the object they're making.
 
-In a simple case, you can also think of this as having the part of the space between them in the compactified area, with one untitled surface protecting the connection rather than two connecting the parts to it.
+In a simple case, one can also think of this as having the part of the space between them in the compactified area, with one untitled surface protecting the connection rather than two connecting the parts to it.
 
 If you need to make the parts able to move arbitrarily far relative to each other, you need some additional mechanism to make them not collide in the compactified area. This requires some space for one of the ends to move; you can use several compactified areas to do that.
 
 This is also possible in compactificationless versions, although you can't make the parts able to move arbitrarily far relative to each other in them.
 
 ## No need for transportation
-With portals, most means of transport can become unnecessary. To understand why, we need to see why we need them.
+With portals, most means of transport can become unnecessary. To understand why, one needs to see why we need them.
 
 To explain why we need to travel long distances, let's think of a function that says how many places we can get to by travelling a distance up to a certain one. It is limited to a ball with the center at our starting point, making it grow at most as $O(d^3)$ where _d_ denotes the distance. Moreover, some parts of that ball are too high or too deep underground to have some things there, so for them, it's $O(d^2)$. (For very large distances, it's $O(1)$ if we don't go to space, but in this case, we have already reached enough places.)
 
@@ -260,14 +287,38 @@ Portals offer a solution: place a portal in a way such that you can see the othe
 ## Impossible entanglements
 _Note that "entanglement" does **not** mean quantum entanglement in the title of this part._
 
-With portals, you can create situations that don't contain them, but are impossible to make otherwise, such as two cups in a position that Orisphera can't describe or find, although they remember seeing that as an image or a rope that was originally a loop tied into a knot or vice versa. To do so, just put one location of a cut surface between the handles/parts of the loop and put them in the pose where they appear to pass through each other, then make the portal recombine with itself to make it go the other direction, push the handles/parts of the loop further, and take the location of the cut surface back out. Another way is to wrap a cut surface around one of the handles/parts of the loop, then make the portal recombine with itself to temporarily "remove" the part, push the other handle/part of the loop through it, and make the portal recombine back and remove it. These ways are equivalent in the sense that, if we add another time dimension like in the plate trick, we can make a continuous transform from one of them to the other one in it.
+With portals, one could create situations that don't contain them, but are impossible to make otherwise, such as:
 
-With a similar trick, you can put a ship model inside a bottle without re-assembling it. To do so, put the bottle and ship in a way that the rotation or parallel transfer that moves one location of a cut surface into the other moves the model into the bottle in the correct way and then move the portal in a way that the model passes through it.
+* two cups in a position that Orisphera can't describe or find, although they remember seeing that as an image or a rope that was originally;
+* a loop tied into a knot or vice versa.
+
+To do so, one could use the following steps:
+
+- Put one location of a cut surface between the handles/parts of the loop;
+- Put them in the pose where they appear to pass through each other;
+- Make the portal recombine with itself to make it go the other direction;
+- Push the handles/parts of the loop further;
+- Take the location of the cut surface back out.
+
+Another way is to:
+
+- Wrap a cut surface around one of the handles/parts of the loop;
+- Make the portal recombine with itself to temporarily "remove" the part;
+- Push the other handle/part of the loop through it;
+- Make the portal recombine back and remove it.
+
+These ways are equivalent in the sense that, if we add another time dimension like in the plate trick, we can make a continuous transform from one of them to the other one in it.
+
+With a similar trick, one could put a ship model inside a bottle without re-assembling it. To do so:
+
+- Imagine the space as two sheets layered in a way that going through the cut surface only changes the sheet;
+- Put the bottle and ship in the correct position;
+- Move the portal in a way that the model passes through it.
 
 This is also possible in compactificationless versions.
 
 ## Cutting with a stationary laser
-Let's say you have a laser that can "cut" something[^1], but you can't move it or the thing you need to cut. In this case, you can make the beam go through a cut surface that moves it. Unfortunately, the strong same-shape requirement makes it hard to cut along curves; probably the best way to do so is by cutting along a polygonal line. (Note that turning isn't simpler than going to a different place; in the unlikely case the laser footprint is narrow and breaking even thin connections between parts may be difficult, you should cut them with a small margin
+Let's say one has a laser that can "cut" something[^1], but can't move it or the thing you need to cut. In this case, they could make the beam go through a cut surface that moves it. Unfortunately, the strong same-shape requirement makes it hard to cut along curves. Probably the best way to do so is by cutting along a polygonal line. (Note that turning isn't simpler than going to a different place. In the unlikely case the laser footprint is narrow and breaking even thin connections between parts may be difficult, you should cut them with a small margin.)
 
 [^1]see https://physics.stackexchange.com/questions/113431/why-do-lasers-cut-is-this-a-case-of-light-acting-as-matter
 
@@ -285,8 +336,15 @@ Another one is PvP where the game temporarily freezes on damage, like in [Hollow
 
 Note that, if the players can see each other's screen, that's a bit weird because they may be able to see what they will do shortly after.
 
+# Uses to explain weird parts in media
+There are some parts in media that the authors probably didn't think through, but portals can explain them.
+
+In some animations, the characters consist of disjoined parts. One of the ways it could be is using portals. See the "Remote moving & matter transfer" section above.
+
+In a kind of animation called object shows, some characters have mouths that are hard to explain. It's reasonable that they appeared without much thought put into them. However, one can normally expect the insides of the mouths to be visible behind (for flat ones) or through (for transparent ones) them. Portals give a possibility for how it could be ([This comic](https://www.objectifiedcomic.com/episode/organspace) is probably inspired by that.) Something similar applies to a door in an animated series called The Ama~~z~~ing Digital circus.
+
 # Coincidences with Portal game series
-Orisphera has found two coincidences between portals and the Portal game series. They haven't played them and don't know any coincidences with gameplay; both are coincidences with its story.
+Orisphera has found two coincidences between portals and the Portal game series. They haven't played them and don't know any coincidences with gameplay. Both are coincidences with its story.
 
 First, Orisphera has seen a summary where it was said that Chell has a gun that can tear space. Untitled surfaces are basically places where we tear the space in our mind and piece it together in a different way.
 
