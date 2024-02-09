@@ -34,13 +34,19 @@ In 3D space, the locations of the cut surface are the bases of a right circular 
 # Compactification
 In the default starting position, one dimension between the locations of the cut surface is compactified. You can use more of them to compactify the other dimensions.
 
-In 2D space, you can bring both locations of another portal into the space with one dimension compactified, push it through the cut surface, and pull it back. This way, the cut surface can recombine with itself, making the portals change the way they can move. (Unlike in an example below (see Super-free portals), Orisphera couldn't find an intermediate state with more degrees of freedom.) After that, there will be an area where both spatial dimensions are compactified, and you can only get there from a remote location.
+In 2D space, one can do the following:
 
-In 3D space, you can make a portal put into the space with a dimension compactified recombine with itself to get two portals there that act like portals in 2D space. If you then compactify the remaining two dimensions and pull the portals you can go between to get to the area with all the dimensions compactified back out as one portal, you get an area with all 3 dimensions compactified that can only be accessed from a remote location, like above.
+- Bring both locations of another portal into the space with one dimension compactified;
+- Push it through the cut surface;
+- Pull it back.
 
-Note that in the latter case, you can't pull the portals used to compactify the second dimension back out because the condition for recombination is only satisfied for one of the two possible starting locations.
+This way, the cut surface can recombine with itself. With WSSR, this makes the portals change the way they can move. (Unlike in an example below (see Super-free portals), Orisphera couldn't find an intermediate state with more degrees of freedom.) After that, there will be an area where both spatial dimensions are compactified, and one can only get there from a remote location.
 
-The above ways compactify the space as a torus. It may seem impossible to compactify it as a sphere because that requires the space to be curved. However, there is a way to do so by only curving space in 3 conical singularities, one of which has the angle $180^\circ$ while the other two have the angle $90^\circ$ each. In the case of portals, they would actually consist of two portals each, and by going between them, you can escape the "compactified" area. To compactify like that, you can bring two cut surfaces together so that both locations of one of the ends of one of the cut surfaces are near on the diagram (and, therefore, indeed) to the locations of one of the ends of the other one and bring the locations of each of the other two closer together.
+In 3D space, one can make a portal put into the space with a dimension compactified recombine with itself to get two portals there that act like portals in 2D space. Then, they can compactify the remaining two dimensions. Finally, they can pull the portals one can go between to get to the area with all the dimensions compactified back out as one portal. This creates an area with all 3 dimensions compactified that can only be accessed from a remote location, like above.
+
+Note that in the latter case, one can't pull the portals used to compactify the second dimension back out. The condition for recombination is only satisfied for one of the two possible starting locations.
+
+The above ways compactify the space as a torus. It may seem impossible to compactify it as a sphere because that requires the space to be curved. However, there is a way to do so by only curving space in 3 conical singularities, one of which has the angle $180^\circ$ while the other two have the angle $90^\circ$ each. In the case of portals, they would actually consist of two portals each, and by going between. them, you can escape the "compactified" area.
 
 # Super-free portals
 In 2D space, if you rotate one of the locations of the cut surface by $180^\circ$, something interesting happens. The locations of the cut surface touch and stick to each other in a single point. After that, you can move the portals to any points as long as you don't make the segments connecting locations of the same portal each parallel. In advanced terms, the system now has 8 degrees of freedom, like a system of 4 point particles has.
