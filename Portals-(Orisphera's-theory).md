@@ -191,6 +191,7 @@ Orisphera knows the following implementations of portals (not counting the time 
 * (WIP) Paul's Weird Adventure (2D, 2DLL) in JS;
 * (Planned) BlenderP (3D, cut surfaces) (if enabled in space settings) (Blender fork);
 * (Planned) A voxel game engine (arbitrary number of dimensions, the method may depend);
+* (Planned) Autortal, a game where the player can't interact with it after the simulation starts (2D, 2DLL);
 * (Planned) A variation of chess (2D, 2DLL).
 
 One wanting to make a computer game with them should note this:
