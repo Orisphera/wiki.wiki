@@ -11,4 +11,4 @@ Here are some of the Orisphera's pseudonyms:
 
 **Dr. Victor Aleksan** is a pseudonym that has only been used once. For historic reasons, Or. Aleksandr Vict is Victor Steinmann.
 
-**"Weird AI" Orisphera** is a pseudonym that hasn't been used yet, but Orisphera plans to use it for a specific purpose.
+**"Weird A|" Orisphera** is a pseudonym that hasn't been used yet, but Orisphera plans to use it for a specific purpose.
