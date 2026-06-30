@@ -1,5 +1,7 @@
 _Orisphera is not a physicist, so everything in this article is just speculations._
 
+_This page contains views Orisphera used to hold on this topic, which are contrary to what Orisphera thinks now. Some changes appeared after the decision of deprecation of OW (although the notes weren't added until way later) and may be published in future publications.
+
 **Portals** are hypothetical physical objects studied by [[Orisphera]]. The name was picked randomly. It may have been influenced by the computer game series _Portal_ if WYG is not the only thing from there that Orisphera used to know but forgot, but the evidence for that is very weak.
 
 Orisphera's idea was to imagine space that can only curve in the form of portals and physics in it.
