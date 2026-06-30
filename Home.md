@@ -1,5 +1,7 @@
 Welcome to Orisphera Wiki!
 
+This wiki is discontinued. I don't dislike the rules of Wikipedia as much as I used to, and I think I'll re-publish information here in other ways later.
+
 This is a general purpose wiki created by [[Orisphera]]. Unlike Wikipedia:
 * Original research and self-promotion are allowed (but it's recommended to mark them);
 * See [[Manual of style]].
